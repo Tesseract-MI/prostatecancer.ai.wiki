@@ -1,4 +1,4 @@
-> # Ensure you are in prostatecancer.ai directory
+> ## Ensure you are in prostatecancer.ai directory
 1. `docker kill $(docker ps -q)` - kills docker containers aka stops app
 2. `git pull` - get latest changes from github
 3.  `cd models` - change directory to `models` folder
