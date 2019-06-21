@@ -6,4 +6,5 @@
 5. `docker-compose up -d` - run what's in models folder
 6. `cd ../` - change directory to parent directory aka go back to main folder
 7. `docker-compose build` - build what's in main directory aka all of the app
+> Step 7 will take a long time, it's okay.
 8. `docker-compose up -d` - run the app
